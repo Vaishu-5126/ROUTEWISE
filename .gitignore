@@ -1,0 +1,4 @@
+RouteWise.exe
+build/
+*.o
+.vscode/
